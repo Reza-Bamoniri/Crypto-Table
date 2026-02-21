@@ -1,0 +1,18 @@
+table {
+      border-collapse: collapse;
+      width: 100%;
+      font-family: sans-serif;
+    }
+    th, td {
+      border: 2px solid #a628d8;
+      padding: 8px;
+      text-align: center;
+      color: #2a0f60;
+      height: 80px;
+      background-color: #fdf7fc;
+      font-size: 18px;
+    }
+    th {
+      background-color: #e8f8ff;
+      font-size: 20px;
+    }
